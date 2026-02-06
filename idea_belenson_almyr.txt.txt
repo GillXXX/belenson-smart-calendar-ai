@@ -1,0 +1,1 @@
+As a student, I want AI to warn me and suggest better scheduling when my calendar is too full, so that I can manage my time without burnout.
