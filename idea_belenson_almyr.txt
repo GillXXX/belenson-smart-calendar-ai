@@ -1,0 +1,1 @@
+As a student, I want AI to automatically rank my calendar events by priority, so that I know which tasks to focus on first each day.
